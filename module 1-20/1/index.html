@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>BMI ক্যালকুলেটর</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 10px;
+      background-color: #f0f8ff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px 0;
+      width: 100%;
+    }
+    #result {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h2>🧮 BMI ক্যালকুলেটর</h2>
+  <label>ওজন (কেজি):</label>
+  <input type="number" id="weight" placeholder="যেমন: 65">
+  
+  <label>উচ্চতা (মিটার):</label>
+  <input type="number" step="0.01" id="height" placeholder="যেমন: 1.7">
+  
+  <button onclick="calculateBMI()">হিসেব করো</button>
+  
+  <div id="result"></div>
+
+  <script>
+    function calculateBMI() {
+      const weight = parseFloat(document.getElementById("weight").value);
+      const height = parseFloat(document.getElementById("height").value);
+
+      if (!weight || !height || height <= 0) {
+        document.getElementById("result").innerText = "সঠিকভাবে ওজন ও উচ্চতা লিখো।";
+        return;
+      }
+
+      const bmi = weight / (height * height);
+      let category = "";
+
+      if (bmi < 18.5) {
+        category = "তুমি আন্ডারওয়েট।";
+      } else {
+        if (bmi <= 24.9) {
+          category = "তোমার ওজন নরমাল।";
+        } else {
+          if (bmi <= 29.9) {
+            category = "তুমি ওভারওয়েট।";
+          } else {
+            category = "তুমি ওবিস (স্থূল)।";
+          }
+        }
+      }
+
+      document.getElementById("result").innerText = `তোমার BMI: ${bmi.toFixed(2)}\nঅবস্থা: ${category}`;
+    }
+  </script>
+
+
+<br> <br>
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>📚 গ্রেড ক্যালকুলেটর</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 10px;
+      background-color: #fff8dc;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px 0;
+      width: 100%;
+    }
+    #result {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h2>📏 গ্রেড ক্যালকুলেটর</h2>
+  <label>তোমার নম্বর (০ থেকে ১০০):</label>
+  <input type="number" id="score" placeholder="যেমন: 85">
+  
+  <button onclick="calculateGrade()">গ্রেড দেখাও</button>
+  
+  <div id="result"></div>
+
+  <script>
+    function calculateGrade() {
+      const score = parseFloat(document.getElementById("score").value);
+      let grade = "";
+
+      if (score >= 90 && score <= 100) {
+        grade = "A";
+      } else if (score >= 80 && score < 90) {
+        grade = "B";
+      } else if (score >= 70 && score < 80) {
+        grade = "C";
+      } else if (score >= 60 && score < 70) {
+        grade = "D";
+      } else if (score >= 0 && score < 60) {
+        grade = "F";
+      } else {
+        document.getElementById("result").innerText = "সঠিক নম্বর লিখো (০ থেকে ১০০)।";
+        return;
+      }
+
+      document.getElementById("result").innerText = `তোমার গ্রেড: ${grade}`;
+    }
+  </script>
+</body>
+</html>
+
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Basic</title>
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+li{
+    color:blue ;
+}
+.places{
+    color:black;
+}
+
+.name-container li {
+    color:rgb(0, 0, 0)
+}
+</style>
+
+
+</head>
+<body>
+    
+
+<header>
+
+    <h1>Welcome to my first dom </h1>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Totam ullam, temporibus nulla, in nemo odit illum dignissimos iste exercitationem laboriosam magni! Eaque, aperiam.</p>
+
+
+</header>
+<main>
+
+<section class="name-container">
+    <h1>My dom start </h1>
+<ul>
+    <li>Maruf</li>
+    <li>Fahim</li>
+    <li>Tamim</li>
+    <li>Monir</li>
+</ul>
+</section>
+
+<section>
+    <h1 id="Fruit">Fruits list</h1>
+    <ul>
+    <li>Apple</li>
+    <li>Banana</li>
+    <li>Mango</li>
+    <li>Luchi</li>
+</ul>
+</section>
+<section>
+    <h1 id="place">Place i like </h1>
+    <ul>
+        <li class="places
+        
+    ">Zoo</li>
+        <li class="places
+        
+    ">Carmichel</li>
+    <li class="places
+    
+">Zilla</li>
+    <li class="places
+    
+">rivar</li>
+</ul>
+</section>
+
+
+
+</main>
+
+
+
+<footer>
+
+
+
+
+
+</footer>
+
+
+
+<script>
+// const student ={
+//     name:'abul',
+//     roll:'604',
+//     section:'B',
+//     study function (time){
+//         console.log(time,'study kortece');
+//     }
+// }
+// console.log("Adding js file ");
+
+const licollection = document.getElementsByTagName('li');
+// console.log(licollection);
+for (const li of licollection){
+    console.log(li.innerText);
+}
+
+const allHeading =  document.getElementsByTagName('h1');
+for (const hed of allHeading){
+    console.log(hed.innerText);
+}
+
+
+
+
+
+</script>
+
+    <script src="dom2.js"></script>
+</body>
+</html>
